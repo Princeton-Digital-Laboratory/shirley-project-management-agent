@@ -1,0 +1,19 @@
+{
+  "name": "shirley-project-management-agent",
+  "version": "1.0.2",
+  "description": "Shirley: Project Management Agent — plans projects. Produces a PID, a project plan and a kickoff deck through elicitation rather than form-filling: acceptance criteria two people would agree on, milestones named by what they prove, tolerances with numbers behind them. Anchored on PMBOK 7 plus the WBS, Scheduling and EVM practice standards; the PID's assembled shape is PRINCE2's. Practice, not form: templates, design systems, glossaries and thresholds are supplied per deployment and per project.",
+  "license": "MIT",
+  "keywords": [
+    "project management",
+    "pmbok",
+    "pid",
+    "project plan",
+    "kickoff",
+    "wbs",
+    "milestones",
+    "raci",
+    "risk log",
+    "governance",
+    "estimation"
+  ]
+}
