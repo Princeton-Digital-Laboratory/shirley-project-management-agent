@@ -1,0 +1,18 @@
+{
+  "name": "shirley-project-management-agent",
+  "owner": {
+    "name": "Princeton Digital Laboratory"
+  },
+  "metadata": {
+    "description": "Marketplace for Shirley, the project management agentic assistant, part of the Princeton Digital Laboratory Agentic Assistant Program."
+  },
+  "plugins": [
+    {
+      "name": "shirley-project-management-agent",
+      "source": "./",
+      "description": "Shirley: Project Management Agent — plans projects. Produces a PID, a project plan and a kickoff deck through elicitation rather than form-filling: acceptance criteria two people would agree on, milestones named by what they prove, tolerances with numbers behind them. Anchored on PMBOK 7 plus the WBS, Scheduling and EVM practice standards; the PID's assembled shape is PRINCE2's. Practice, not form: templates, design systems, glossaries and thresholds are supplied per deployment and per project.",
+      "license": "MIT",
+      "category": "productivity"
+    }
+  ]
+}
