@@ -63,6 +63,18 @@ scope rather than project scope. Templates for both are in `ledgers/`.
 **Project context** lives in the project. Stakeholders, tolerances, calendar,
 risk appetite, open decisions.
 
+## Install
+
+Claude Code:
+
+```
+/plugin install shirley-project-management-agent --marketplace Princeton-Digital-Laboratory/shirley-project-management-agent
+```
+
+Claude (chat and Cowork), for a whole Team or Enterprise organisation: an Owner opens Organization settings > Plugins & skills, selects Add > Sync from GitHub, and enters `Princeton-Digital-Laboratory/shirley-project-management-agent`.
+
+Claude (Cowork), for yourself: on the Plugins page, select Add marketplace and enter `Princeton-Digital-Laboratory/shirley-project-management-agent`.
+
 ## Setting it up for a project
 
 Copy the files in `domain-contract/` into the project and fill them in.
